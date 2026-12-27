@@ -25,11 +25,10 @@ The goal was to transform raw sales records into meaningful insights that could 
 
 ### Key Performance Indicators
 
-KPI| Result
-Total Revenue| $34,492,035.97
-Total Orders| 178,437
-Units Sold| 209,079
-Average Order Value| $193.30
+- **Total Revenue:** $34,492,035.97
+- **Total Orders:** 178,437
+- **Units Sold:** 209,079
+- **Average Order Value:** $193.30
 
 ### Key Findings
 
