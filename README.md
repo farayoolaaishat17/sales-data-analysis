@@ -59,7 +59,7 @@ The dashboard brings together four key performance indicators and eight charts c
 It also includes slicers that allow users to filter the dashboard by product, city and month.
 
 #### Part 1
-![Sales Dashboard - Part 1](./salesperformancedashboard1.PNG
+![Sales Dashboard - Part 1](./salesperformancedashboard1.PNG)
 
 #### Part 2
 ![Sales Dashboard - Part 2](./salesperformancedashboard2.PNG)
